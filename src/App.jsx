@@ -25,7 +25,8 @@ function App() {
         <PricingOption pricingPromise={pricingPromise}></PricingOption>
       </Suspense>
     </main>
-    {/* <ResultChart></ResultChart> */}
+    <ResultChart></ResultChart>
+
 
     
     </>
